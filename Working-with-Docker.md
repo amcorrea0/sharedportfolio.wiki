@@ -24,4 +24,11 @@ https://github.com/amcorrea0/sharedportfolio/blob/dev/jenkins/docker-compose.yml
 
 <img width="1228" alt="image" src="https://user-images.githubusercontent.com/121843579/220191188-2b27f2d9-d2a2-451d-a942-52129519760d.png">
 
+Password Inicial: /var/jenkins_home/secrets/InitialAdminPassword
+
+Para ingresar al contenedor:
+
+% docker exec -ti jenkins bash
+
+<img width="984" alt="image" src="https://user-images.githubusercontent.com/121843579/220192462-6489e356-2dbe-4770-879e-62fa742b9d1c.png">
 
